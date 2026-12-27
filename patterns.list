@@ -1,0 +1,15 @@
+1. HIGH RISK PERMISSIONS
+
+READ_SMS = "true"
+RECEIVE_SMS = "true"
+SEND_SMS = "true"
+BIND_ACCESSIBILITY_SERVICE = "true"
+READ_CONTACTS = "true"
+RECORD_AUDIO = "true"
+SYSTEM_ALERT_WINDOW = "true"
+READ_CALL_LOG = "true"
+
+2. STEALER ENDPOINTS
+
+TELEGRAM_BOT = "api.telegram.org/bot"
+DISCORD_WEBHOOK = "https://discord.com"
