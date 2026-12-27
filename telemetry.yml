@@ -1,0 +1,18 @@
+# CARI TERUS SAMPAI MAMPUS
+
+engine:
+  name: VirusApp Deep Scanner
+  linked_binary: VirusApp.sh
+  max_archive_depth: 5
+  buffer_limit_mb: 512
+
+policies:
+  block_on_stealer_api: true
+  inspect_hidden_dex: true
+  verify_apk_v2_signature: true
+
+endpoints_watchlist:
+  - pattern: "api.telegram.org/bot"
+    severity: critical
+  - pattern: "https://discord.com"
+    severity: critical
