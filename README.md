@@ -1,18 +1,29 @@
 # About Tools
 
-> **Virus App** is a tool designed to scan the contents of application files, such as game mods or other modified apps. This scanning system inspects internal files inside the app to detect malware, ransomware, and other viruses. If a virus is detected, the exact location and name of the `.dex` file will be shown; if none is found, it will not be displayed.
+> **Virus App** is a tool designed to scan the contents of application files, such as game mods or other modified apps. This scanning system inspects internal files inside the app to detect malware, ransomware, and other viruses. If a virus is detected, the exact location and name of the `.dex` file will be shown if none is found, it will not be displayed.
 ---
-> **Virus App** ini merupakan tools pemindai isi aplikasi, seperti game mods atau aplikasi mods lainnya. Sistem pemindaian ini mengecek file-file di dalam aplikasi untuk mendeteksi adanya virus malware, ransomware, dll. Jika terdeteksi ada virus maka akan diberitahu posisi nama file `.dex`-nya, kalau tidak ada maka tidak akan disebutkan.
+> **Virus App** ini merupakan tool pemindai isi aplikasi, seperti game mods atau aplikasi mods lainnya. Sistem pemindaian ini mengecek file-file di dalam aplikasi untuk mendeteksi adanya virus malware, ransomware, dll. Jika terdeteksi ada virus maka akan diberitahu posisi nama file `.dex`-nya, kalau tidak ada maka tidak akan disebutkan.
 
 # Installation
 
-1. `pkg update && pkg upgrade -y`
-2. `termux-setup-storage`
-3. `pkg install git clamav aapt coreutils unzip -y`
-4. `freshclam`
-5. `git clone https://github.com/Boiescylosh/VirusApp`
-6. `cd VirusApp`
-7. `bash VirusApp.sh`
+```
+pkg update && pkg upgrade -y
+```
+```
+pkg install git clamav aapt coreutils unzip -y
+```
+```
+freshclam
+```
+```
+git clone https://github.com/Boiescylosh/VirusApp
+```
+```
+cd VirusApp
+```
+```
+bash VirusApp.sh
+```
 
 # Preview Virus Detected
 
