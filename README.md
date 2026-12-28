@@ -31,6 +31,6 @@ bash VirusApp.sh
   * **File:** `classes2.dex`
   * **Threat:** `Android.Trojan.Banker-84920`
 
-* **Suspicious Telegram Stealer Endpoints:**
+* **Suspicious Endpoints:**
   * **File:** `classes2.dex`
   * **URL:** `api.telegram.org/bot712345678:AAHxyzContohToken`
