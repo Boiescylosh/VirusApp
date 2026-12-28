@@ -1,6 +1,6 @@
-#!/bin/bash
-export LC_ALL=C
 # PASTI MAU NYOLONG?
+
+export LC_ALL=C
 set +x +v 2>/dev/null
 
 _LojIIf94Ch() {
