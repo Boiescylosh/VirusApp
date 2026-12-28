@@ -1,5 +1,4 @@
-1. HIGH RISK PERMISSIONS
-
+# HIGH RISK PERMISSIONS
 READ_SMS
 RECEIVE_SMS
 SEND_SMS
@@ -9,7 +8,9 @@ RECORD_AUDIO
 SYSTEM_ALERT_WINDOW
 READ_CALL_LOG
 
-2. STEALER ENDPOINTS
-
+# STEALER ENDPOINTS
 api.telegram.org/bot
 https://discord.com
+https://discordapp.com/api/webhooks/
+https://webhook.site/
+https://pastebin.com/raw/
