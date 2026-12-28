@@ -2,17 +2,19 @@
 
 engine:
   name: VirusApp Deep Scanner
-  linked_binary: VirusApp.sh
-  max_archive_depth: 5
-  buffer_limit_mb: 512
+  linked_script: VirusApp.sh
+  max_archive_size_mb: 512
+  clamav_max_filesize: 500M
 
-policies:
-  block_on_stealer_api: true
+scan_policy:
   inspect_hidden_dex: true
-  verify_apk_v2_signature: true
+  audit_manifest_flags: true
+  decode_base64_iocs: true
 
-endpoints_watchlist:
+watchlist:
   - pattern: "api.telegram.org/bot"
     severity: critical
-  - pattern: "https://discord.com"
+  - pattern: "discord.com/api/webhooks/"
     severity: critical
+  - pattern: "SYSTEM_ALERT_WINDOW"
+    severity: medium
