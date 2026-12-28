@@ -4,7 +4,7 @@
 ---
 > **Virus App** ini merupakan tool pemindai isi aplikasi, seperti game mods atau aplikasi mods lainnya. Sistem pemindaian ini mengecek file-file di dalam aplikasi untuk mendeteksi adanya virus malware, ransomware, dll. Jika terdeteksi ada virus maka akan diberitahu posisi nama file `.dex`-nya, kalau tidak ada maka tidak akan disebutkan.
 
-# Installation
+# Installation ( Termux )
 
 ```
 pkg update && pkg upgrade -y
@@ -24,6 +24,56 @@ cd VirusApp
 ```
 bash VirusApp.sh
 ```
+
+# Installation ( WSL )
+
+```
+sudo apt update && sudo apt upgrade -y
+```
+```
+sudo apt install git clamav aapt unzip coreutils -y 
+```
+```
+sudo freshclam
+```
+```
+git clone https://github.com/Boiescylosh/VirusApp
+```
+```
+cd VirusApp
+```
+```
+bash VirusApp.sh
+```
+---
+**If There's an Error**
+- sudo apt install aapt -y
+
+# Installation (Linux)
+
+Ubuntu / Debian / Mint / Kali / WSL
+
+```
+sudo apt update
+```
+```
+sudo apt install git clamav aapt unzip coreutils -y
+```
+```
+sudo freshclam
+```
+```
+git clone https://github.com/Boiescylosh/VirusApp
+```
+```
+cd VirusApp
+```
+```
+bash VirusApp.sh
+```
+---
+**If There's an Error**
+- sudo apt install aapt -y
 
 # Preview Virus Detected
 
