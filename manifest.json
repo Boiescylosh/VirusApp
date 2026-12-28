@@ -1,21 +1,24 @@
 {
-  "module": "VirusApp-Engine",
-  "version": "1.0.0-stable",
+  "module": "VirusApp",
+  "version": "2.0.0",
   "entry_point": "VirusApp.sh",
-  "architecture": {
-    "target_os": "Android-ARM64",
-    "execution_env": "Termux-Userspace",
-    "virtualization": "Multi-Layer-XOR-Gzip"
+  "runtime": {
+    "target_os": "Android",
+    "execution_env": "Termux / Linux / WSL",
+    "dependencies": ["clamscan", "aapt", "sha256sum", "unzip"]
   },
-  "heuristic_pipeline": {
-    "dex_bytecode_inspection": true,
-    "native_so_entropy_scan": true,
-    "manifest_permission_audit": true,
-    "c2_webhook_pattern_match": true
+  "features": {
+    "metadata_audit": true,
+    "permission_audit": true,
+    "clamav_scan": true,
+    "manifest_flags_check": true,
+    "endpoint_pattern_scan": true,
+    "base64_ioc_scan": true,
+    "yara_optional": true,
+    "virustotal_optional": true
   },
-  "integrity_control": {
-    "checksum_algorithm": "SHA-256",
-    "tamper_protection": "strict",
-    "author": "Boiescylosh"
-  }
+  "integrity": {
+    "hash_algorithm": "SHA-256"
+  },
+  "author": "Boiescylosh"
 }
